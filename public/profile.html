@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | PinGo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>PinGo</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="#" id="logoutButton">Logout</a>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-card profile-card">
+            <img src="pingo-logo.png" alt="PinGo logo" class="auth-logo">
+
+            <span class="hero-label">A LITTLE ABOUT YOU</span>
+            <h1>Create Your Profile</h1>
+            <p class="auth-description">Help your future meetup friends get to know you.</p>
+
+            <form id="profileForm">
+                <div class="form-group">
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Your city</label>
+                    <input type="text" id="city" placeholder="Which city are you in?" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="interests">Interests</label>
+                    <input type="text" id="interests" placeholder="e.g. Shopping, music, cafés" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="bio">About you <span class="optional-text">(optional)</span></label>
+                    <textarea id="bio" placeholder="Tell people a little about yourself..."></textarea>
+                </div>
+
+                <button type="submit">Save Profile →</button>
+            </form>
+
+            <p class="auth-footer">Your plans, your people, your PinGo.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

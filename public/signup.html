@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | PinGo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>PinGo</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="auth-page">
+        <section class="auth-card">
+            <img src="pingo-logo.png" alt="PinGo logo" class="auth-logo">
+
+            <span class="hero-label">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h1>Create Your Account</h1>
+            <p class="auth-description">Meet new people. Discover new plans. Make memories.</p>
+
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Create password</label>
+                    <input type="password" id="password" placeholder="At least 6 characters" minlength="6" required>
+                </div>
+
+                <button type="submit">Create Account →</button>
+            </form>
+
+            <p class="auth-footer">Already have an account? <a href="login.html">Login</a></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

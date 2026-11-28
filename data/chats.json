@@ -1,0 +1,68 @@
+[
+  {
+    "eventId": "1792994714874",
+    "eventTitle": "dance",
+    "members": [
+      "1793006467118"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793003074505",
+    "eventTitle": "coffee",
+    "members": [
+      "1793006467118"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1792995656988",
+    "eventTitle": "bike ride",
+    "members": [
+      "1793006467118"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793008194801",
+    "eventTitle": "Diwali party",
+    "members": [
+      "1792992584434"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793008795612",
+    "eventTitle": "Cricket Match",
+    "members": [
+      "1792992584434",
+      "1793008914515"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793008684266",
+    "eventTitle": "Bike ride",
+    "members": [
+      "1792992584434",
+      "1793008914515"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793008288702",
+    "eventTitle": "Coffee",
+    "members": [
+      "1793008914515"
+    ],
+    "messages": []
+  },
+  {
+    "eventId": "1793008094941",
+    "eventTitle": "Shopping",
+    "members": [
+      "1793008914515"
+    ],
+    "messages": []
+  }
+]

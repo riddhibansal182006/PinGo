@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events | PinGo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+<header class="events-header">
+    <a href="index.html" class="events-brand">
+        <img src="pingo-logo.png" alt="PinGo logo">
+        <span>PinGo</span>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="profile.html" id="profileLink">My Profile</a>
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="signup.html" id="signupLink">Sign Up</a>
+        <a href="#" id="logoutButton">Logout</a>
+    </nav>
+</header>
+
+    <main>
+        <section class="events-intro">
+            <span class="hero-label">GOOD PLANS START HERE</span>
+            <h1>Find your next <span>something.</span></h1>
+            <p>Discover local plans, meet new people, and make your free time more memorable.</p>
+        </section>
+
+        <section class="create-event-section">
+            <div class="section-heading">
+                <div>
+                    <span class="hero-label">GOT A PLAN?</span>
+                    <h2>Create an Event</h2>
+                    <p>Bring people together around something you love.</p>
+                </div>
+            </div>
+
+            <form id="eventForm" class="event-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="title">Event name</label>
+                        <input type="text" id="title" placeholder="e.g. Weekend shopping" required>
+                    </div>
+
+<div class="form-group">
+    <label for="city">City</label>
+    <input type="text" id="city" placeholder="Enter city" required>
+</div>
+
+<div class="form-group">
+    <label for="location">Event location</label>
+    <input type="text" id="location" placeholder="e.g. Elante Mall, Chandigarh" required>
+</div>
+
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date" required min="">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Tell people about your plan</label>
+                    <textarea id="description" placeholder="What are you planning? Who can join?"></textarea>
+                </div>
+
+                <button type="submit">Create Event <span>→</span></button>
+            </form>
+        </section>
+
+        <section class="explore-section">
+            <div class="section-heading explore-heading">
+<div>
+    <span class="hero-label">YOUR NEXT ADVENTURE</span>
+    <h2>Explore Events</h2>
+    <p>There might be someone looking for the same plan as you.</p>
+</div>
+                <div class="event-count-box">
+                    <strong id="eventCount">0</strong>
+                    <span>events found</span>
+                </div>
+            </div>
+
+            <div class="event-search">
+                <input type="text" id="searchCity" placeholder="Search by city...">
+                <button type="button" id="searchButton">Search</button>
+                <button type="button" id="showAllButton" class="secondary-button">Show All</button>
+            </div>
+
+            <div id="map"></div>
+
+            <div id="eventsList"></div>
+        </section>
+    </main>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

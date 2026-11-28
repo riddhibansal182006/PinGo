@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1792992351891",
+    "name": "Riddhi Bansal",
+    "email": "bansalriddhi02@gmail.com",
+    "password": "$2b$10$VvbXm980qBmrQ6QG08cqeut2UME75vJn.xjlzfkuRKa/tpfmA9xPm"
+  },
+  {
+    "id": "1792992584434",
+    "name": "Naman Bansal",
+    "email": "bansalnaman112233@gmail.com",
+    "password": "$2b$10$JgQNoQymCsfqwbWTy9Rir.qYCDmxK8YIGlhOFabcTOoM6PCsNQ5wm",
+    "fullName": "Naman",
+    "city": "Toronto",
+    "interests": "sportsss",
+    "bio": "hii this is naman!!!",
+    "profileCompleted": true
+  },
+  {
+    "id": "1793005671274",
+    "name": "srishti",
+    "email": "srishti1540.becse24@chitkkara.edu.in",
+    "password": "$2b$10$Y4nJWSAedf3tEAK2.a9RLegAG8BM3oEmZmVfP0aqEMnVsTgsCm81u",
+    "profileCompleted": true,
+    "fullName": "srishti",
+    "city": "bathinda",
+    "interests": "shopping",
+    "bio": "hi !"
+  },
+  {
+    "id": "1793006467118",
+    "name": "srishti",
+    "email": "srishti1540.becse24@chitkara.edu.in",
+    "password": "$2b$10$J6vl7dZdzH.0EW/m/NQGlelD3idjcdDe8zQ3rD0GjViLeRB18QbIS",
+    "profileCompleted": true,
+    "fullName": "srishti",
+    "city": "bathinda",
+    "interests": "shopping",
+    "bio": "hii!"
+  },
+  {
+    "id": "1793008914515",
+    "name": "Riddhi Bansal",
+    "email": "riddhibansall06@gmail.com",
+    "password": "$2b$10$2SvOdSBh9Rl7hDab9sZcQOy3GcStMlsYHyuCSNd2wcPRj1/r7cdTG",
+    "profileCompleted": true,
+    "fullName": "Riddhi",
+    "city": "Bathinda",
+    "interests": "dance and music",
+    "bio": "Hi, I am Riddhi ! Just here to explore the city, try new food spots, and meet cool people. Always down for live music, casual coffee chats, or a weekend hike. Say hi if you are heading to the same event!\n"
+  }
+]

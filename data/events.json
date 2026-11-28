@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1793008094941",
+    "title": "Shopping",
+    "city": "zirakpur",
+    "location": "cosmo mall",
+    "date": "2026-10-29",
+    "description": "we can go shopping and then have some yummy food! let's connect.",
+    "latitude": 30.6372889,
+    "longitude": 76.8219276,
+    "createdBy": "1793006467118",
+    "createdByName": "srishti",
+    "attendees": [
+      "1793008914515"
+    ]
+  },
+  {
+    "id": "1793008194801",
+    "title": "Diwali party",
+    "city": "bathinda",
+    "location": "mittal mall",
+    "date": "2026-11-01",
+    "description": "Diwali party!!!!",
+    "latitude": 30.2305731,
+    "longitude": 74.9357092,
+    "createdBy": "1793006467118",
+    "createdByName": "srishti",
+    "attendees": [
+      "1792992584434"
+    ]
+  },
+  {
+    "id": "1793008288702",
+    "title": "Coffee",
+    "city": "chandigarh",
+    "location": "elante mall",
+    "date": "2026-10-28",
+    "description": "",
+    "latitude": 30.7054354,
+    "longitude": 76.8009556,
+    "createdBy": "1793006467118",
+    "createdByName": "srishti",
+    "attendees": [
+      "1793008914515"
+    ]
+  },
+  {
+    "id": "1793008684266",
+    "title": "Bike ride",
+    "city": "Shimla",
+    "location": "Mall Road",
+    "date": "2026-11-06",
+    "description": "lets go for bike riding to shimla!!",
+    "latitude": 31.1047742,
+    "longitude": 77.161717,
+    "createdBy": "1792992584434",
+    "createdByName": "Naman",
+    "attendees": [
+      "1792992584434",
+      "1793008914515"
+    ]
+  },
+  {
+    "id": "1793008795612",
+    "title": "Cricket Match",
+    "city": "Mohali",
+    "location": "I. S. Bindra Punjab Cricket Stadium",
+    "date": "2026-10-31",
+    "description": "lets connect and go watch cricket match!!",
+    "latitude": null,
+    "longitude": null,
+    "createdBy": "1792992584434",
+    "createdByName": "Naman",
+    "attendees": [
+      "1792992584434",
+      "1793008914515"
+    ]
+  },
+  {
+    "id": "1793009297881",
+    "title": "shopping!!",
+    "city": "Mohali",
+    "location": "CP 67",
+    "date": "2026-11-01",
+    "description": "Lets meet and shop for this diwalii!!",
+    "latitude": 30.6908804,
+    "longitude": 76.7114879,
+    "createdBy": "1793008914515",
+    "createdByName": "Riddhi",
+    "attendees": []
+  }
+]
