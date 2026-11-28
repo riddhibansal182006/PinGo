@@ -1,5 +1,4 @@
 # PinGo
-a # PinGo — Pin it, Find it, Go!
 
 PinGo is a city-based meetup web application. Users can create events, explore events by city, join events, and use event group chats.
 
